@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+    <Fragment>
+        <DirectoryRef Id="INSTALLFOLDER">
+            <Component Id="cmpF14360575718910402D01A26706AF170" Guid="{D4E40436-2471-4811-B862-366480BBF7D1}">
+                <File Id="filA9ECFD926921B498EFD775CB7E3A0A3B" KeyPath="yes" Source="$(var.AgeCalculator.TargetDir)AgeCalculator.exe" />
+            </Component>
+            <Component Id="cmp9BD5697F68B2294C363B8D2EB5620910" Guid="{C9638642-946F-4134-9259-DBC7343E1D79}">
+                <File Id="fil89CA639745C7F73D9474B7B08F120127" KeyPath="yes" Source="$(var.AgeCalculator.TargetDir)AgeCalculator.exe.config" />
+            </Component>
+            <Component Id="cmp03647CE2ABF0A53374F8F3565F22FE7B" Guid="{92A18D9C-2AFB-4DC2-A206-FA3B771607DE}">
+                <File Id="filCC7378B7CCF4F99280C5FFDC41BDE158" KeyPath="yes" Source="$(var.AgeCalculator.TargetDir)AgeCalculator.pdb" />
+            </Component>
+            <Component Id="cmpBAD027947E70446D193CD2DEAEEF5775" Guid="{03577875-BFE8-4991-9C20-98B97CEE3CEB}">
+                <File Id="fil83078B70B83DA3C44BE9E70FE55F9E81" KeyPath="yes" Source="$(var.AgeCalculator.TargetDir)AgeCalculatorLib.dll" />
+            </Component>
+            <Component Id="cmp74E0ABF1DD4D6269C5D8F31E860565B1" Guid="{0AA0EA07-7EB4-42BF-9DAE-FCA4A6F9FCC5}">
+                <File Id="fil80BE795A3010714233ADDD369F4BA2AD" KeyPath="yes" Source="$(var.AgeCalculator.TargetDir)AgeCalculatorLib.pdb" />
+            </Component>
+            <Component Id="cmpBC4FC00A26E7D32479D42D3411317FC5" Guid="{AD7D8138-4DD5-4150-B560-1DB45562CC69}">
+                <File Id="fil90A8AAD9FC612906D405476D61CEA3F4" KeyPath="yes" Source="$(var.AgeCalculator.TargetDir)Newtonsoft.Json.dll" />
+            </Component>
+            <Component Id="cmp125C379E185231EFADA4CB4301BD0A9E" Guid="{B1081149-39C8-402B-9F61-5202E175330A}">
+                <File Id="fil3A2F44A7730E98D18E0948B3261DFABD" KeyPath="yes" Source="$(var.AgeCalculator.TargetDir)Newtonsoft.Json.xml" />
+            </Component>
+        </DirectoryRef>
+    </Fragment>
+    <Fragment>
+        <ComponentGroup Id="AgeCalculatorComponents">
+            <ComponentRef Id="cmpF14360575718910402D01A26706AF170" />
+            <ComponentRef Id="cmp9BD5697F68B2294C363B8D2EB5620910" />
+            <ComponentRef Id="cmp03647CE2ABF0A53374F8F3565F22FE7B" />
+            <ComponentRef Id="cmpBAD027947E70446D193CD2DEAEEF5775" />
+            <ComponentRef Id="cmp74E0ABF1DD4D6269C5D8F31E860565B1" />
+            <ComponentRef Id="cmpBC4FC00A26E7D32479D42D3411317FC5" />
+            <ComponentRef Id="cmp125C379E185231EFADA4CB4301BD0A9E" />
+        </ComponentGroup>
+    </Fragment>
+</Wix>

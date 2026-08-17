@@ -1,0 +1,7 @@
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\bin\Release\Newtonsoft.Json.xml
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\bin\Release\AgeCalculatorLib.pdb
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\bin\Release\AgeCalculatorLib.dll
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\bin\Release\AgeCalculator.exe.config
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\bin\Release\Newtonsoft.Json.dll
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\bin\Release\AgeCalculator.exe
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\bin\Release\AgeCalculator.pdb

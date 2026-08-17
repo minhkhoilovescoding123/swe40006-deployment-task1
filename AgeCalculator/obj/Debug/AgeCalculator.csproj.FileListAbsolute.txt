@@ -1,0 +1,7 @@
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\bin\Debug\AgeCalculator.exe.config
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\bin\Debug\AgeCalculator.exe
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\bin\Debug\AgeCalculator.pdb
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\obj\Debug\AgeCalculator.csproj.AssemblyReference.cache
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\obj\Debug\AgeCalculator.csproj.CoreCompileInputs.cache
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\obj\Debug\AgeCalculator.exe
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculator\obj\Debug\AgeCalculator.pdb

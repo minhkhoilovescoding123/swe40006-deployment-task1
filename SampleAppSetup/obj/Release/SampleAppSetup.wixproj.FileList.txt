@@ -1,0 +1,6 @@
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\SampleAppSetup\bin\Release\SampleAppSetup.msi
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\SampleAppSetup\bin\Release\SampleAppSetup.wixpdb
+obj\Release\Product.wixobj
+obj\Release\SampleAppSetup.wixproj.BindContentsFileListnull.txt
+obj\Release\SampleAppSetup.wixproj.BindOutputsFileListnull.txt
+obj\Release\SampleAppSetup.wixproj.BindBuiltOutputsFileListnull.txt

@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../SampleAppSetup/SampleAppSetup.wixproj">
+    <Platform Project="x86" />
+    <Build />
+  </Project>
+  <Project Path="SampleApp.csproj" />
+</Solution>

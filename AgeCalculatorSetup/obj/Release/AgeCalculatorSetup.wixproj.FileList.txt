@@ -1,0 +1,7 @@
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculatorSetup\bin\Release\AgeCalculatorSetup.msi
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\AgeCalculatorSetup\bin\Release\AgeCalculatorSetup.wixpdb
+obj\Release\Product.wixobj
+obj\Release\AgeCalculatorSetup.wixproj.BindContentsFileListnull.txt
+obj\Release\AgeCalculatorSetup.wixproj.BindOutputsFileListnull.txt
+obj\Release\AgeCalculatorSetup.wixproj.BindBuiltOutputsFileListnull.txt
+obj\Release\Components.wixobj

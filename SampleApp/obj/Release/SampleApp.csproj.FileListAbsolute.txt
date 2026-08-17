@@ -1,0 +1,7 @@
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\SampleApp\bin\Release\SampleApp.exe.config
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\SampleApp\bin\Release\SampleApp.exe
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\SampleApp\bin\Release\SampleApp.pdb
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\SampleApp\obj\Release\SampleApp.csproj.AssemblyReference.cache
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\SampleApp\obj\Release\SampleApp.csproj.CoreCompileInputs.cache
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\SampleApp\obj\Release\SampleApp.exe
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\SampleApp\obj\Release\SampleApp.pdb

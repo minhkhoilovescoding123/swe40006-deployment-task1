@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../AgeCalculatorLib/AgeCalculatorLib.csproj" Id="e2575be6-950a-49e9-83ce-fd03e2f90e25" />
+  <Project Path="../AgeCalculatorSetup/AgeCalculatorSetup.wixproj" Id="8200b6f7-f106-4e2c-a390-28afc197646d">
+    <Platform Project="x86" />
+    <Build />
+  </Project>
+  <Project Path="AgeCalculator.csproj" Id="48f450fd-e01e-4f60-ade7-ddee32f3df59" />
+</Solution>

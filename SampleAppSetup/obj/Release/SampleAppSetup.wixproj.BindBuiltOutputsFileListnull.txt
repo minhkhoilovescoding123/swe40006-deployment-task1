@@ -1,0 +1,2 @@
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\SampleAppSetup\bin\Release\SampleAppSetup.msi
+D:\mystuffs\ComputerScience\Sem226_SoftDeplEvolution\Deployment Task 1\SampleAppSetup\bin\Release\SampleAppSetup.wixpdb
